@@ -6,7 +6,7 @@ I'm into game theory, signal processing and algorithmic trading, and I do a fair
 
 **Languages:** C++, Python, Dart, LaTeX
 
-**Elsewhere:** IGTS (Indian Game Theory Society), table tennis, Music Club
+**Elsewhere:** IGTS (Indian Game Theory Society)
 
 Email: priyeshajha604@gmail.com
 
