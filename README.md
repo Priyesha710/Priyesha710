@@ -10,6 +10,8 @@ I'm into game theory, signal processing and algorithmic trading, and I do a fair
 
 Email: priyeshajha604@gmail.com
 
+a lil bonsai 
+<img src="output/bonsai-growth.gif" width="384" alt="my git-bonsai" />
 <!--- - 👋 Hi, I’m @Priyesha710
 - 👀 I’m interested in learning java script (type script) and web development.
 - 🌱 I’m currently in class tenth learning javascript. 
